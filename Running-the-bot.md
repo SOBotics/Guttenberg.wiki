@@ -16,3 +16,15 @@ apikey=[your key]
 ---
 
 **Please be aware, that you will automatically join all the rooms, Guttenberg is configured for! Before you run the bot, it would be nice, if you tell the room-owners of SOBotics.**
+
+---
+
+Additionally, it is useful to set the minimum score required for a report and the quantifiers in `properties/general.properties` like this:
+
+```
+minimumScore=0.77
+quantifierBodyMarkdown=1
+quantifierCodeOnly=3
+quantifierPlaintext=1
+quantifierQuotes=0.5
+```
