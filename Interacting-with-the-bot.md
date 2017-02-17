@@ -24,4 +24,4 @@ This command won't fix any issues. It just resets the variable that prevents Gut
 
 **Reboot command:**
 
-There are two options for this command. `soft` will reset all scheduled executors. `hard` will shut down Guttenberg and launch a new process. If no option is specified, Guttenberg will choose `soft`.
+There are two options for this command. `soft` will reset all scheduled executors. `hard` will shut down Guttenberg and launch a new process. If no option is specified, Guttenberg will choose `soft`. _Only moderators and room owners can use this command._
