@@ -4,13 +4,20 @@ If you want to contribute, you might want to run the bot for testing. To start p
 username=[your username]
 email=[your e-mail address]
 password=[your password]
-location=[something like: username-test]
+location=[something like: username/test]
+production_instance=[should be "false", if you are not running this on a server]
 ```
 
 Optionally, you can add an API-key to make up to 10,000 requests to the SE API per day:
 
 ```
 apikey=[your key]
+```
+
+If your instance should be connected to [Redunda](https://redunda.erwaysoftware.com), you need to add your API-key:
+
+```
+redunda_apikey=[your key]
 ```
 
 ---
