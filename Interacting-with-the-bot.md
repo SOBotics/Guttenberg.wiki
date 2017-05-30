@@ -1,3 +1,5 @@
+## General commands
+
 These are the available commands:
 
 ```
@@ -25,3 +27,7 @@ This command won't fix any issues. It just resets the variable that prevents Gut
 **Reboot command:**
 
 There are two options for this command. `soft` will reset all scheduled executors. `hard` will shut down Guttenberg and launch a new process. If no option is specified, Guttenberg will choose `soft`. _Only moderators and room owners can use this command._
+
+## Sending feedback
+
+ROs and mods can reply to a report with `k` or `f`. The feedback is not logged (yet), but Guttenberg will edit the report to indicate that someone checked that post.
