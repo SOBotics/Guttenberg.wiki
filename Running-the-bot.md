@@ -6,6 +6,7 @@ email=[your e-mail address]
 password=[your password]
 location=[something like: username/test]
 production_instance=[should be "false", if you are not running this on a server]
+redunda_apikey=[The Redunda API key for your instance]
 ```
 
 Optionally, you can add an API-key to make up to 10,000 requests to the SE API per day:
@@ -29,9 +30,11 @@ redunda_apikey=[your key]
 Additionally, it is useful to set the minimum score required for a report and the quantifiers in `properties/general.properties` like this:
 
 ```
-minimumScore=0.77
+minimumScore=0.8
 quantifierBodyMarkdown=1
 quantifierCodeOnly=3
 quantifierPlaintext=1
 quantifierQuotes=0.5
+minimumPostLength=200
+minimumExactMatchLength=100
 ```
