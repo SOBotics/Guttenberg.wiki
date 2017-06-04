@@ -6,7 +6,6 @@ email=[your e-mail address]
 password=[your password]
 location=[something like: username/test]
 production_instance=[should be "false", if you are not running this on a server]
-redunda_apikey=[The Redunda API key for your instance]
 ```
 
 Optionally, you can add an API-key to make up to 10,000 requests to the SE API per day:
