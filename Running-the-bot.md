@@ -20,6 +20,12 @@ If your instance should be connected to [Redunda](https://redunda.erwaysoftware.
 redunda_apikey=[your key]
 ```
 
+To get results from external sites, you'll need an API-key for Google:
+
+```
+google-api=[your key]
+```
+
 ---
 
 **Please be aware, that you will automatically join all the rooms, Guttenberg is configured for! Before you run the bot, it would be nice, if you tell the room-owners of SOBotics.**
