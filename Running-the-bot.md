@@ -26,6 +26,13 @@ To get results from external sites, you'll need an API-key for Google:
 google-api=[your key]
 ```
 
+A connection to [CopyPastor](https://github.com/SOBotics/CopyPastor) can be established, when you add these two properties:
+
+```
+copypastor_url=[url]
+copypastor_key=[api-key]
+```
+
 ---
 
 **Please be aware, that you will automatically join all the rooms, Guttenberg is configured for! Before you run the bot, it would be nice, if you tell the room-owners of SOBotics.**
