@@ -30,4 +30,4 @@ There are two options for this command. `soft` will reset all scheduled executor
 
 ## Sending feedback
 
-ROs and mods can reply to a report with `k` or `f`. The feedback is not logged (yet), but Guttenberg will edit the report to indicate that someone checked that post.
+Users can reply to a report with `k` or `f`. The feedback is logged on CopyPator, and Guttenberg will edit the report to indicate that someone checked that post.
